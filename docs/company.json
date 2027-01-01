@@ -3,9 +3,15 @@
   "company": "COMPANIA NATIONALA DE TRANSPORTURI AERIENE ROMANE TAROM SA",
   "brand": "TAROM",
   "status": "activ",
-  "location": ["Otopeni"],
-  "website": ["https://www.tarom.ro"],
-  "career": ["https://www.tarom.ro/despre-noi/compania-tarom/cariere"],
+  "location": [
+    "Otopeni"
+  ],
+  "website": [
+    "https://www.tarom.ro"
+  ],
+  "career": [
+    "https://www.tarom.ro/despre-noi/compania-tarom/cariere"
+  ],
   "scraperFile": "https://github.com/peviitor-scrapers/compania-nationala-de-transporturi-aeriene-romane-tarom-sa-python-scraper/actions/workflows/scrape.yml",
   "ownJobUrlPrefix": "https://new-api.tarom.ro/assets/pdf/"
 }
